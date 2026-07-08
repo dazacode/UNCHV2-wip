@@ -1,5 +1,6 @@
 <script lang="ts">
   import Button from "$lib/components/button.svelte";
+  import UserProfileNav from "$lib/components/user-profile-nav.svelte";
   import { cn } from "$lib/utils.js";
   import { page } from "$app/state";
   import { toggleMode } from "mode-watcher";
@@ -56,7 +57,7 @@
     </nav>
 
     <!-- Right -->
-    <div class="flex items-center gap-1">
+    <div class="flex items-center gap-1.5">
       <Button
         variant="ghost"
         size="icon"
@@ -67,6 +68,7 @@
         <RiSunLine class="hidden size-5 dark:block" />
         <RiMoonLine class="size-5 dark:hidden" />
       </Button>
+      <UserProfileNav />
     </div>
   </div>
 </header>
